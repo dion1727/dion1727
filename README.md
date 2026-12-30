@@ -23,26 +23,25 @@ Lately I’ve been exploring machine learning, data analysis and software archit
 
 ## What I work with
 
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/profile/skills-night.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/skills-day.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/skills-night.gif">
+  <img src="assets/profile/skills-day.gif" width="100%" alt="Hello, Dion! in Rust, Python, JavaScript, PHP and SQL">
+</picture>
+
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,php,laravel,mysql,html,css,git,github,vscode&amp;perline=10" width="570" alt="Python, JavaScript, PHP, Laravel, MySQL, HTML, CSS, Git, GitHub and VS Code">
+  <img src="https://skillicons.dev/icons?i=rust,python,js,php,laravel,mysql,html,css,git,github,vscode&amp;perline=11" width="630" alt="Rust, Python, JavaScript, PHP, Laravel, MySQL, HTML, CSS, Git, GitHub and VS Code">
 </p>
 
 | Area | My toolkit |
 | :--- | :--- |
+| Languages | Rust, Python, JavaScript, PHP and SQL |
 | Frontend | HTML, CSS and JavaScript for responsive layouts and interactions |
 | Backend | Python, PHP, Laravel and REST APIs |
 | Data | MySQL, SQL queries and structured data |
 | Workflow | VS Code, Git, GitHub and the command line |
-
-## Dipasca
-
-<img align="right" width="64" alt="Dipasca logo" src="assets/dipasca.png">
-
-Dipasca is a local Python app for learning cryptography. Send a signed message as Alice, open it as Bob, then change a copy of the packet to see what happens during verification.
-
-The app uses RSA-OAEP to encrypt messages and attachments, RSA-PSS for signatures and SHA-256 for fingerprints. The shared server processes the original text, so I use sample messages for the demo.
-
-<a href="assets/dipasca-login.webp"><img src="assets/dipasca-login.webp" width="100%" alt="Dipasca, the local cryptography workspace with a Paris skyline and a sign-in panel"></a>
 
 <a name="arcade"></a>
 
